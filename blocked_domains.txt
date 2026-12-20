@@ -536,8 +536,6 @@
 0.0.0.0 yandexadexchange.net
 :: yandexadexchange.net
 0.0.0.0 bdapi-in-ads.realmemobile.com
-0.0.0.0 tes-blokir.example.com
-:: tes-blokir.example.com
 :: bdapi-in-ads.realmemobile.com
 0.0.0.0 bdapi-ads.realmemobile.com
 :: bdapi-ads.realmemobile.com
