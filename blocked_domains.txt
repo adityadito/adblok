@@ -7,8 +7,6 @@
 :: a.nel.cloudflare.com
 0.0.0.0 a.teads.tv
 :: a.teads.tv
-0.0.0.0 acceptguide.com
-:: acceptguide.com
 0.0.0.0 ad.doubleclick.net
 :: ad.doubleclick.net
 0.0.0.0 ad.samsungadhub.com
@@ -41,8 +39,6 @@
 :: ads.google.com
 0.0.0.0 ads.linkedin.com
 :: ads.linkedin.com
-0.0.0.0 ads.oppomobile.com
-:: ads.oppomobile.com
 0.0.0.0 ads.pinterest.com
 :: ads.pinterest.com
 0.0.0.0 ads.pubmatic.com
@@ -53,8 +49,6 @@
 :: ads.tiktok.com
 0.0.0.0 ads.yahoo.com
 :: ads.yahoo.com
-0.0.0.0 ads.yap.yahoo.com
-:: ads.yap.yahoo.com
 0.0.0.0 ads.youtube.com
 :: ads.youtube.com
 0.0.0.0 ads30.adcolony.com
@@ -63,8 +57,6 @@
 :: adsdk.yandex.ru
 0.0.0.0 adserver.unityads.unity3d.com
 :: adserver.unityads.unity3d.com
-0.0.0.0 adservetx.media.net
-:: adservetx.media.net
 0.0.0.0 adservice.google.com
 :: adservice.google.com
 0.0.0.0 adsfs.oppomobile.com
@@ -95,8 +87,6 @@
 :: analytics-api.samsunghealthcn.com
 0.0.0.0 analytics-sg.tiktok.com
 :: analytics-sg.tiktok.com
-0.0.0.0 analytics.data.hicloud.com
-:: analytics.data.hicloud.com
 0.0.0.0 analytics.facebook.com
 :: analytics.facebook.com
 0.0.0.0 analytics.google.com
@@ -177,8 +167,6 @@
 :: books-analytics-events.apple.com
 0.0.0.0 browser.sentry-cdn.com
 :: browser.sentry-cdn.com
-0.0.0.0 bs.serving-sys.com
-:: bs.serving-sys.com
 0.0.0.0 business-api.tiktok.com
 :: business-api.tiktok.com
 0.0.0.0 business.samsungusa.com
@@ -209,8 +197,6 @@
 :: click.googleanalytics.com
 0.0.0.0 click.oneplus.cn
 :: click.oneplus.cn
-0.0.0.0 click.oneplus.com
-:: click.oneplus.com
 0.0.0.0 cm.g.doubleclick.net
 :: cm.g.doubleclick.net
 0.0.0.0 config.samsungads.com
@@ -247,8 +233,6 @@
 :: ep1.adtrafficquality.google
 0.0.0.0 esp.rtbhouse.com
 :: esp.rtbhouse.com
-0.0.0.0 events.hotjar.io
-:: events.hotjar.io
 0.0.0.0 events.reddit.com
 :: events.reddit.com
 0.0.0.0 events.redditmedia.com
@@ -271,10 +255,6 @@
 :: gemini.yahoo.com
 0.0.0.0 geo.yahoo.com
 :: geo.yahoo.com
-0.0.0.0 global.adserver.yahoo.com
-:: global.adserver.yahoo.com
-0.0.0.0 globalapi.ad.xiaomi.com
-:: globalapi.ad.xiaomi.com
 0.0.0.0 google-analytics.com
 :: google-analytics.com
 0.0.0.0 googleads.g.doubleclick.net
@@ -361,8 +341,6 @@
 :: metrics2.data.hicloud.com
 0.0.0.0 metrics3.data.hicloud.com
 :: metrics3.data.hicloud.com
-0.0.0.0 metrics4.data.hicloud.com
-:: metrics4.data.hicloud.com
 0.0.0.0 metrics5.data.hicloud.com
 :: metrics5.data.hicloud.com
 0.0.0.0 metrika.yandex.ru
@@ -429,8 +407,6 @@
 :: rtb.openx.net
 0.0.0.0 s0.2mdn.net
 :: s0.2mdn.net
-0.0.0.0 sa.api.intl.miui.com
-:: sa.api.intl.miui.com
 0.0.0.0 samsung-com.112.2o7.net
 :: samsung-com.112.2o7.net
 0.0.0.0 samsungads.com
@@ -531,13 +507,9 @@
 :: widgets.pinterest.com
 0.0.0.0 wowrapidly.com
 :: wowrapidly.com
-0.0.0.0 www.cdn.ad.xiaomi.com
-:: www.cdn.ad.xiaomi.com
 0.0.0.0 www.google-analytics.com
 :: www.google-analytics.com
 0.0.0.0 www.googleadservices.com
 :: www.googleadservices.com
 0.0.0.0 yandexadexchange.net
 :: yandexadexchange.net
-0.0.0.0 youtube.cleverads.vn
-:: youtube.cleverads.vn

@@ -2,7 +2,6 @@
 6b491e6f43ebc2fd224a945d3972266b.safeframe.googlesyndication.com
 a.nel.cloudflare.com
 a.teads.tv
-acceptguide.com
 ad.doubleclick.net
 ad.samsungadhub.com
 adc3-launch.adcolony.com
@@ -19,18 +18,15 @@ ads.adfox.ru
 ads.facebook.com
 ads.google.com
 ads.linkedin.com
-ads.oppomobile.com
 ads.pinterest.com
 ads.pubmatic.com
 ads.reddit.com
 ads.tiktok.com
 ads.yahoo.com
-ads.yap.yahoo.com
 ads.youtube.com
 ads30.adcolony.com
 adsdk.yandex.ru
 adserver.unityads.unity3d.com
-adservetx.media.net
 adservice.google.com
 adsfs.oppomobile.com
 adsrvr.org
@@ -46,7 +42,6 @@ an.facebook.com
 an.yandex.ru
 analytics-api.samsunghealthcn.com
 analytics-sg.tiktok.com
-analytics.data.hicloud.com
 analytics.facebook.com
 analytics.google.com
 analytics.mobile.yandex.net
@@ -87,7 +82,6 @@ beacons5.gvt2.com
 beacons5.gvt3.com
 books-analytics-events.apple.com
 browser.sentry-cdn.com
-bs.serving-sys.com
 business-api.tiktok.com
 business.samsungusa.com
 careers.hotjar.com
@@ -103,7 +97,6 @@ ck.ads.oppomobile.com
 claritybt.freshmarketer.com
 click.googleanalytics.com
 click.oneplus.cn
-click.oneplus.com
 cm.g.doubleclick.net
 config.samsungads.com
 config.unityads.unity3d.com
@@ -122,7 +115,6 @@ doubleclick.net
 e2c59.gcp.gvt2.com
 ep1.adtrafficquality.google
 esp.rtbhouse.com
-events.hotjar.io
 events.reddit.com
 events.redditmedia.com
 events3alt.adcolony.com
@@ -134,8 +126,6 @@ fwtracks.freshmarketer.com
 g2.gumgum.com
 gemini.yahoo.com
 geo.yahoo.com
-global.adserver.yahoo.com
-globalapi.ad.xiaomi.com
 google-analytics.com
 googleads.g.doubleclick.net
 googleadservices.com
@@ -179,7 +169,6 @@ metrics.mzstatic.com
 metrics1.data.hicloud.com
 metrics2.data.hicloud.com
 metrics3.data.hicloud.com
-metrics4.data.hicloud.com
 metrics5.data.hicloud.com
 metrika.yandex.ru
 mon-sg.capcutapi.com
@@ -213,7 +202,6 @@ rt.applovin.com
 rt.applvn.com
 rtb.openx.net
 s0.2mdn.net
-sa.api.intl.miui.com
 samsung-com.112.2o7.net
 samsungads.com
 script.hotjar.com
@@ -264,8 +252,6 @@ weather-analytics-events.apple.com
 webview.unityads.unity3d.com
 widgets.pinterest.com
 wowrapidly.com
-www.cdn.ad.xiaomi.com
 www.google-analytics.com
 www.googleadservices.com
 yandexadexchange.net
-youtube.cleverads.vn
