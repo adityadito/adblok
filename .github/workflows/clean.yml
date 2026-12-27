@@ -1,0 +1,31 @@
+name: Bersihkan domain mati
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buang domain yang sudah tidak ada
+        run: |
+          set -euo pipefail
+          status() { dig +tries=3 +time=5 @1.1.1.1 "$1" A | sed -n 's/.*status: \([A-Z]*\),.*/\1/p'; }
+          [ "$(status google.com)" = NOERROR ] || { echo "DNS bermasalah, batal"; exit 1; }
+          : > keep.txt; : > dead.txt
+          for d in $(sed 's/#.*//' my_domains.txt | tr -d '\r' | awk 'NF{print tolower($NF)}' | sort -u); do
+            if [ "$(status "$d" || true)" = NXDOMAIN ]; then echo "$d" >> dead.txt; else echo "$d" >> keep.txt; fi
+          done
+          total=$(cat keep.txt dead.txt | wc -l); dead=$(wc -l < dead.txt)
+          echo "Dibuang $dead dari $total domain:"; cat dead.txt
+          [ $((dead * 2)) -lt "$total" ] || { echo "Terlalu banyak, batal"; exit 1; }
+          mv keep.txt my_domains.txt; rm dead.txt
+          {
+            echo "# === DAFTAR BLOKIR (ADS & TELEMETRY) - dibuat otomatis, edit my_domains.txt ==="
+            awk '{print "0.0.0.0 "$1; print ":: "$1}' my_domains.txt
+          } > blocked_domains.txt
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add my_domains.txt blocked_domains.txt
+          git diff --cached --quiet || (git commit -m "Buang domain mati" && git push)
