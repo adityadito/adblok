@@ -1,6 +1,8 @@
 name: Bersihkan domain mati
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 20 1 * *'
 permissions:
   contents: write
 jobs:
